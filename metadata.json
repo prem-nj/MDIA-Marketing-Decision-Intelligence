@@ -1,0 +1,6 @@
+{
+  "name": "DataPilot AI",
+  "description": "Intelligent Data Analytics and Decision Intelligence platform with automated profiling, human-in-the-loop data cleaning, conversational AI analytics, interactive visualizations, decision tracking, and one-click PowerPoint generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
